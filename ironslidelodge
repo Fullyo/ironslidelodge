@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullyo Proposal | Iron Slide Lodge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #10b981, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent),
+                        radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.1), transparent);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+    <!-- Header / Nav -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">f</span>
+                </div>
+                <span class="font-bold text-xl tracking-tight">fullyo</span>
+            </div>
+            <div class="text-sm font-medium text-slate-500 uppercase tracking-widest">Elite Package Proposal</div>
+        </div>
+    </header>
+
+    <main class="hero-bg pb-20">
+        <!-- Hero Section -->
+        <section class="max-w-5xl mx-auto px-6 pt-16 pb-12 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Iron Slide Lodge <br>
+                <span class="gradient-text">The Elite Digital Growth System</span>
+            </h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-10">
+                A high-performance 2-in-1 website ecosystem designed to automate your operations and maximize direct booking revenue.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white px-6 py-3 rounded-full card-shadow font-semibold text-blue-600 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    API Integrated PMS
+                </div>
+                <div class="bg-white px-6 py-3 rounded-full card-shadow font-semibold text-emerald-600 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                    Zero Commission Focus
+                </div>
+            </div>
+        </section>
+
+        <!-- The Core Value Proposition -->
+        <section class="max-w-5xl mx-auto px-6 py-12">
+            <div class="bg-white rounded-3xl p-8 md:p-12 card-shadow border border-slate-100">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-2xl font-bold mb-4">Real-Time Data Intelligence</h2>
+                        <p class="text-slate-600 mb-6">
+                            The foundation of this solution is a deep API Integration with your Property Management System (PMS). This eliminates manual double entry and ensures your data is always accurate.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="bg-blue-100 text-blue-600 rounded-full p-1 mt-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </span>
+                                <div><strong class="block">Automated Syncing</strong> Calendar availability and pricing changes update across all platforms instantly.</div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="bg-blue-100 text-blue-600 rounded-full p-1 mt-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </span>
+                                <div><strong class="block">Centralized Control</strong> Manage settings once in the PMS; it reflects on your websites in real time.</div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="bg-blue-100 text-blue-600 rounded-full p-1 mt-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </span>
+                                <div><strong class="block">Error Prevention</strong> Built-in safeguards to prevent outdated information or double booking.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                        <div class="aspect-video bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold shadow-inner">
+                            <div class="text-center">
+                                <div class="text-3xl uppercase">Sync Active</div>
+                                <div class="text-xs uppercase opacity-70 mt-2 tracking-widest">PMS Ecosystem Bridge</div>
+                            </div>
+                        </div>
+                        <div class="mt-6 space-y-3">
+                            <div class="flex justify-between text-sm border-b pb-2">
+                                <span class="text-slate-500">Inventory Management</span>
+                                <span class="font-semibold text-emerald-600 uppercase">Synchronized</span>
+                            </div>
+                            <div class="flex justify-between text-sm border-b pb-2">
+                                <span class="text-slate-500">Manual Data Entry</span>
+                                <span class="font-semibold text-red-500 uppercase">Eliminated</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The 2-in-1 Package Breakdown -->
+        <section class="max-w-5xl mx-auto px-6 py-12">
+            <h2 class="text-3xl font-bold text-center mb-12 uppercase tracking-tight text-slate-800">The 2-in-1 Website Package</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Website 1: Retreat -->
+                <div class="bg-white rounded-3xl p-8 card-shadow border-t-4 border-blue-500">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold">1. Retreat Experience Website</h3>
+                            <p class="text-sm text-slate-500 italic">Experience + Selling</p>
+                        </div>
+                        <span class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase">Full Build</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-600 mb-8">
+                        <li class="flex gap-2"><span>•</span> 6 to 9 page comprehensive presentation</li>
+                        <li class="flex gap-2"><span>•</span> Amenities, Location, and Activities sections</li>
+                        <li class="flex gap-2"><span>•</span> Multi-day and self-hosted retreat formats</li>
+                        <li class="flex gap-2"><span>•</span> Flexible duration and booking controls</li>
+                        <li class="flex gap-2"><span>•</span> Secure checkout via Stripe or PayPal</li>
+                        <li class="flex gap-2"><span>•</span> SEO configuration + mobile optimization</li>
+                    </ul>
+                </div>
+                <!-- Website 2: Direct Booking -->
+                <div class="bg-white rounded-3xl p-8 card-shadow border-t-4 border-emerald-500">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold">2. Direct Booking Website</h3>
+                            <p class="text-sm text-slate-500 italic">Conversion + Revenue</p>
+                        </div>
+                        <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full uppercase text-nowrap">Bonus Included</span>
+                    </div>
+                    <p class="mb-4 text-sm font-semibold text-emerald-600">Bypass OTA commissions (Airbnb/VRBO) and save 15% to 20% on every single booking.</p>
+                    <ul class="space-y-4 text-slate-600 mb-8">
+                        <li class="flex gap-2"><span>•</span> High-conversion 1-page landing structure</li>
+                        <li class="flex gap-2"><span>•</span> Native PMS booking engine integration via API</li>
+                        <li class="flex gap-2"><span>•</span> Speed-optimized for instant reservations</li>
+                        <li class="flex gap-2"><span>•</span> Direct Booking Strategy Blueprint</li>
+                        <li class="flex gap-2"><span>•</span> Optimized to convert visitors into bookings</li>
+                        <li class="flex gap-2"><span>•</span> Real-time calendar availability sync</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Foundation & Operations -->
+        <section class="max-w-5xl mx-auto px-6 py-12">
+            <div class="bg-slate-900 rounded-3xl p-8 md:p-12 text-white">
+                <div class="mb-10 text-center">
+                    <h2 class="text-3xl font-bold mb-4">Elite Operational Foundation</h2>
+                    <p class="text-slate-400">We optimize the back-office systems that power your business.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-blue-400 mb-2 uppercase text-xs tracking-widest">Strategy</h4>
+                        <h5 class="font-bold mb-2">Analysis & Blueprint</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">System overview, property optimization review, and implementation plan adapted for multi-page configuration.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-emerald-400 mb-2 uppercase text-xs tracking-widest">Growth</h4>
+                        <h5 class="font-bold mb-2">Multi-Channel Onboarding</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">Assistance with Booking.com and Google Vacation Rental setup + synchronization of pricing and messaging.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-blue-400 mb-2 uppercase text-xs tracking-widest">Efficiency</h4>
+                        <h5 class="font-bold mb-2">PMS Optimization</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">Review of core automations for confirmations, guest check-ins, and automated messaging workflows.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-emerald-400 mb-2 uppercase text-xs tracking-widest">Insights</h4>
+                        <h5 class="font-bold mb-2">Analytics & Visibility</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">Performance tracking setup and foundational marketing to support high direct booking visibility.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-blue-400 mb-2 uppercase text-xs tracking-widest">Success</h4>
+                        <h5 class="font-bold mb-2">Training & Support</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">Complete documentation and team training to ensure you are confident in your new system.</p>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <h4 class="font-semibold text-emerald-400 mb-2 uppercase text-xs tracking-widest">Value</h4>
+                        <h5 class="font-bold mb-2">Strategy Blueprint</h5>
+                        <p class="text-xs text-slate-400 leading-relaxed">A custom Direct Booking Strategy Blueprint (valued at $500) to guide your long-term success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Growth Services -->
+        <section class="max-w-5xl mx-auto px-6 py-12">
+            <h2 class="text-2xl font-bold mb-8">Optional Growth Services</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 card-shadow">
+                    <h4 class="font-bold mb-2">Blog SEO Content</h4>
+                    <p class="text-xs text-slate-500 mb-4">4 posts per month (1 per week) to boost organic search engine visibility.</p>
+                    <div class="text-blue-600 font-bold">$100 / month</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 card-shadow">
+                    <h4 class="font-bold mb-2">Social Media (FB)</h4>
+                    <p class="text-xs text-slate-500 mb-4">3 weekly posts for $250 / month or Daily posting for $500 / month.</p>
+                    <div class="text-blue-600 font-bold text-nowrap">$250 to $500 / month</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 card-shadow">
+                    <h4 class="font-bold mb-2">Google Ads</h4>
+                    <p class="text-xs text-slate-500 mb-4">Setup and optimization. Recommended starting ad spend: $10 to $20 per day.</p>
+                    <div class="text-blue-600 font-bold">$300 / month</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Summary -->
+        <section class="max-w-3xl mx-auto px-6 py-12">
+            <div class="bg-white p-8 md:p-12 rounded-3xl card-shadow text-center border-2 border-blue-600 relative">
+                <div class="inline-block bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase mb-4 tracking-widest">Elite Package Selection</div>
+                <h3 class="text-2xl font-bold mb-2">Total Package Investment</h3>
+                <div class="text-6xl font-black text-slate-900 mb-6">$5,500</div>
+                
+                <div class="grid grid-cols-2 gap-4 text-left text-sm font-medium text-slate-600 mb-10">
+                    <div class="flex items-center gap-2">✓ Retreat Site (6 to 9 Pgs)</div>
+                    <div class="flex items-center gap-2">✓ Bonus Booking Site</div>
+                    <div class="flex items-center gap-2">✓ PMS API Integration</div>
+                    <div class="flex items-center gap-2">✓ Multi-Channel Sync</div>
+                    <div class="flex items-center gap-2">✓ Strategy Blueprint</div>
+                    <div class="flex items-center gap-2">✓ Team Training</div>
+                </div>
+
+                <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-2xl transition-all shadow-lg shadow-blue-200">
+                    Approve Proposal & Kickoff Project
+                </button>
+                <p class="mt-4 text-xs text-slate-400">Foundation for long-term direct booking growth</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-100 py-12 text-center text-slate-400 text-xs uppercase tracking-widest">
+        <div class="max-w-5xl mx-auto px-6">
+            <p>&copy; 2026 Fullyo. Proprietary and Confidential. Prepared for Iron Slide Lodge.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
